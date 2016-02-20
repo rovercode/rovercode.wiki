@@ -9,7 +9,7 @@
 * JQuery
 * Foundation 4
 
-# Hardware options
+# Hardware (Rover) options
 * Next Thing Co. C.H.I.P
 * Beaglebone Black
 * Raspberry Pi (any)
