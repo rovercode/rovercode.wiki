@@ -1,7 +1,13 @@
-## Guidelines
-* Talk on the [the mailing list](http://rovercode.org/cgi-bin/mailman/listinfo/developers). For now, this project operates as a benevolent dictatorship -- I won't be hard to convince, but you gotta convince me.
+## How to Contribute
+* Join [the mailing list](http://rovercode.org/cgi-bin/mailman/listinfo/developers).
 
-* Use [the bug tracker](https://github.com/aninternetof/blockly/issues).
+* [Get set up](https://github.com/aninternetof/rovercode/wiki/Getting-Set-Up)
+
+* Pick a feature you want to implement or a bug you want to fix from [the issue tracker](https://github.com/aninternetof/blockly/issues).
+
+* Create a feature/my_feature or a fix/fix_some_bug branch off of the development branch
+
+* Make a pull request against development of your feature or fix branch
 
 ## Status
 Blockly is usable, but with lots of features ready to be added. [The bug tracker](https://github.com/aninternetof/blockly/issues) shows all of our ideas so far. 
