@@ -8,9 +8,6 @@
 * Python 2
 * MPEG streamer
 
-### Used in client web interface
-* Blockly
-
 ### Robot hardware options
 * Next Thing Co. C.H.I.P
 * Beaglebone Black (untested at the moment)
