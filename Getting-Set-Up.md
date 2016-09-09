@@ -26,6 +26,7 @@ $ https://github.com/google/closure-library.git
 * Start redis on its default port
 * Start mpg-streamer on port 8080
 * start rover-service.py
+
 *TODO: Start all of these things from the rover service*
 
 ### Then, on your PC or tablet...
