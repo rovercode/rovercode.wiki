@@ -1,5 +1,5 @@
 ## How to Contribute
-* Join [the mailing list](http://rovercode.org/cgi-bin/mailman/listinfo/developers).
+* Join [the mailing list](http://rovercode.org/cgi-bin/mailman/listinfo/developers) and say hello on [our chat](https://gitter.im/aninternetof/rovercode)
 
 * [Get set up](https://github.com/aninternetof/rovercode/wiki/Getting-Set-Up)
 
