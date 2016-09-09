@@ -13,3 +13,15 @@
 Blockly is usable, but with lots of features ready to be added. [The bug tracker](https://github.com/aninternetof/blockly/issues) shows all of our ideas so far. 
 
 The next major step is to move the back-end from PHP to something more modern and fun (probably python Flask?).
+
+## Roadmap
+Here are the most important files.
+* www/mission-control.html -- the main interface
+* www/css/mission-control.css -- styling for the main page
+* www/js/mission-control.js -- javascript for the main page (mostly loading and saving designs)
+* www/js/blockly-api.js -- the interface between the sandboxed javascript and the real world
+* www/blockly/blocks/* -- the the blocks
+* www/blockly/generators/* -- the code generators for the blocks
+* www/*.php -- functions called by the client and dump events into the redis queue
+* rover-service/rover-service.py -- the service-side service that listens to the redis queue for commands and sends sensor events
+
