@@ -17,7 +17,7 @@
 ```
 $ git clone https://git.io/rovercode.git
 $ cd rovercode
-$ git clone https://github.com/aninternetof/blockly
+$ git clone https://github.com/aninternetof/blockly.git
 $ https://github.com/google/closure-library.git
 ```
 
