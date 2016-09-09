@@ -6,4 +6,4 @@
 ## Status
 Blockly is usable, but with lots of features ready to be added. [The bug tracker](https://github.com/aninternetof/blockly/issues) shows all of our ideas so far. 
 
-The next major step is to move the back-end from PHP with Fast-CGI to something more modern and fun (probably python Flask?).
+The next major step is to move the back-end from PHP to something more modern and fun (probably python Flask?).
