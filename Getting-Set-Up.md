@@ -16,9 +16,10 @@
 ## Getting the Source
 ```
 $ git clone https://git.io/rovercode.git
-$ cd rovercode
+$ cd rovercode/www
 $ git clone https://github.com/aninternetof/blockly.git
-$ https://github.com/google/closure-library.git
+$ git clone https://github.com/google/closure-library.git
+$ git clone https://github.com/NeilFraser/JS-Interpreter.git
 ```
 
 ## Trying It Out
