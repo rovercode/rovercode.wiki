@@ -25,3 +25,6 @@ Here are the most important files.
 * www/*.php -- functions called by the client and dump events into the redis queue
 * rover-service/rover-service.py -- the service-side service that listens to the redis queue for commands and sends sensor events
 
+## Coding Standard
+* Python indentation is 4 spaces
+* Line endings are LF, not CRLF (though at the moment you'll see CRLF around -- please fix it when you see it!)
