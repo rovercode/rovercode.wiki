@@ -26,5 +26,5 @@ Here are the most important files.
 * rover-service/rover-service.py -- the service-side service that listens to the redis queue for commands and sends sensor events
 
 ## Coding Standard
-* Python indentation is 4 spaces
+* Indentation is 4 spaces
 * Line endings are LF, not CRLF (though at the moment you'll see CRLF around -- please fix it when you see it!)
