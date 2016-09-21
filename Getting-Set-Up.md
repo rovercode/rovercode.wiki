@@ -15,7 +15,7 @@
 
 ## Getting the Source (current release)
 ```
-$ git clone https://git.io/rovercode.git
+$ git clone https://github.com/aninternetof/rovercode.git
 $ cd rovercode/www
 $ git clone https://github.com/aninternetof/blockly.git
 $ git clone https://github.com/google/closure-library.git
