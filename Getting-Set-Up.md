@@ -13,13 +13,17 @@
 * Beaglebone Black (untested at the moment)
 * Raspberry Pi (untested at the moment)
 
-## Getting the Source
+## Getting the Source (current release)
 ```
 $ git clone https://git.io/rovercode.git
 $ cd rovercode/www
 $ git clone https://github.com/aninternetof/blockly.git
 $ git clone https://github.com/google/closure-library.git
 $ git clone https://github.com/NeilFraser/JS-Interpreter.git
+```
+## Getting the Source (current development)
+```
+$ git clone --recursive https://github.com/aninternetof/rovercode.git -b development
 ```
 
 ## Trying It Out
