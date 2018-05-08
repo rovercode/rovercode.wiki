@@ -1,4 +1,4 @@
-We're so glad you're interested in helping make rovercode even better! Whether you've got years of experience or you're pretty new to coding, we think you can make great contributions, and we are here to help and support you.
+We're so glad you're interested in helping make rovercode even better! Whether you've got years of experience or you're pretty new to coding, you can make great contributions, and we are here to help and support you.
 
 You can get a hand from the founders in lots of ways
 * Pop into [our chatroom](http://chat.rovercode.com).
