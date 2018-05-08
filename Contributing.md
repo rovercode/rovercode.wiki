@@ -10,7 +10,7 @@ And if you ever need to, we'd be happy to set up a time to video chat and screen
 ## How to Get Started
 * Join our [our chat](http://chat.rovercode.com) and say hello in any of the rooms!
 
-* Find a feature ticket that you'd be exited to work on. There are two pieces of rovercode, and therefore two collections of tickets: [rovercode-web](https://github.com/rovercode/rovercode/issues) (our website with the Blockly web app) and [rovercode](https://github.com/rovercode/rovercode/issues) (the code that runs on the rover hardware).
+* Find a feature ticket that you'd be exited to work on. There are two pieces of rovercode, and therefore two collections of tickets: [rovercode-web](https://github.com/rovercode/rovercode/issues) (our website with the Blockly web app) and [rovercode](https://github.com/rovercode/rovercode/issues) (the code that runs on the rover hardware to control the motors and whatnot).
 
 * Get set up by following the READMEs on [rovercode-web](https://github.com/rovercode/rovercode-web/blob/development/README.md) or [rovercode](https://github.com/rovercode/rovercode/blob/development/README.md). We work hard to make setup super easy, but remember to [reach out](http://chat.rovercode.com) if you have any issues!
 
