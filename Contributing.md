@@ -1,30 +1,26 @@
-## How to Contribute
-* Join [the mailing list](http://rovercode.org/cgi-bin/mailman/listinfo/developers) and say hello on [our chat](https://gitter.im/aninternetof/rovercode)
+We're so glad you're interested in helping make rovercode even better! Whether you've got years of experience or you're pretty new to coding, we think you can make great contributions, and we are here to help and support you.
 
-* [Get set up](https://github.com/aninternetof/rovercode/wiki/Getting-Set-Up)
+You can get a hand from the founders in lots of ways
+* Pop into [our chatroom](http://chat.rovercode.com).
+* Add a comment to the ticket you're working on.
+* Email developers@rovercode.com
 
-* Pick a feature you want to implement or a bug you want to fix from [the issue tracker](https://github.com/aninternetof/rovercode/projects/1).
+If it helps, we'd be happy to set up a time to video chat and screen-share!
 
-* Create a feature/my_feature or a fix/fix_some_bug branch off of the development branch
+## How to Get Started
+* Join our [our chat](http://chat.rovercode.com) and say hello in any of the rooms!
 
-* Make a pull request against development of your feature or fix branch
+* Find a feature ticket that you'd be exited to work on. There are two pieces of rovercode, and therefore two collections of tickets: [rovercode-web](https://github.com/rovercode/rovercode/issues) (our website with the Blockly web app) and [rovercode](https://github.com/rovercode/rovercode/issues) (the code that runs on the rover hardware).
 
-## Status
-Blockly is usable, but with lots of features ready to be added. [The bug tracker](https://github.com/aninternetof/rovercode/projects/1) shows all of our ideas so far. 
+* Get set up by following the READMEs on [rovercode-web](https://github.com/rovercode/rovercode-web/blob/development/README.md) or [rovercode](https://github.com/rovercode/rovercode/blob/development/README.md). We work hard to make setup super easy, but remember to [reach out](http://chat.rovercode.com) if you have any issues!
 
-Our current major step is to move the back-end from PHP to something more modern and fun (probably python Flask?).
+* Create a branch off the development branch called something like <ISSUE_NUMBER>-some-cool-feature.
 
-## Roadmap
-Here are the most important files.
-* www/mission-control.html -- the main interface
-* www/css/mission-control.css -- styling for the main page
-* www/js/mission-control.js -- javascript for the main page (mostly loading and saving designs)
-* www/js/blockly-api.js -- the interface between the sandboxed javascript and the real world
-* www/blockly/blocks/* -- the the blocks
-* www/blockly/generators/* -- the code generators for the blocks
-* www/*.php -- functions called by the client and dump events into the redis queue
-* rover-service/rover-service.py -- the service-side service that listens to the redis queue for commands and sends sensor events
+* Make your changes and commit them!
+
+* [Make a pull request](https://help.github.com/articles/about-pull-requests/) of your branch against development.
+
+If you are new to using GitHub to collaborate, [they have a nice guide](https://guides.github.com/introduction/flow/) to get the basic idea of it.
 
 ## Coding Standard
-* Indentation is 4 spaces
-* Line endings are LF, not CRLF (though at the moment you'll see CRLF around -- please fix it when you see it!)
+* We use Python's [PEP8 coding standard](https://www.python.org/dev/peps/pep-0008/). The READMEs have instructions for running a style-checker (prospector) that will tell you if you have any style issues. If you can't seem to make it happy, just make your pull request anyway, and we'll help you get it straightened out!
