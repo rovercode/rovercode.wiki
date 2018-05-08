@@ -5,7 +5,7 @@ You can get in touch with the folks at rovercode in lots of ways:
 * Add a comment to the ticket you're working on.
 * Email developers@rovercode.com .
 
-If it helps, we'd be happy to set up a time to video chat and screen-share!
+And if you ever need to, we'd be happy to set up a time to video chat and screen-share!
 
 ## How to Get Started
 * Join our [our chat](http://chat.rovercode.com) and say hello in any of the rooms!
