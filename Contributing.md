@@ -27,3 +27,6 @@ If you are new to using GitHub to collaborate, [they have a nice guide](https://
 
 ## Coding Standard
 * We use Python's [PEP8 coding standard](https://www.python.org/dev/peps/pep-0008/). The READMEs have instructions for running a style-checker (prospector) that will tell you if you have any style issues. If you can't seem to make it happy, just make your pull request anyway, and we'll help you get it straightened out!
+
+## Code of Conduct
+We expect all interactions related to rovercode to meet our [code of conduct](https://github.com/rovercode/rovercode-web/blob/development/docs/code_of_conduct.rst). Please report any violations to brady@rovercode.com .
