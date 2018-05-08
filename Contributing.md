@@ -7,6 +7,9 @@ You can get in touch with the folks at rovercode in lots of ways:
 
 And if you ever need to, we'd be happy to set up a time to video chat and screen-share!
 
+## What is rovercode?
+rovercode is an open-source educational robotics platform. Create code that listens to the rover's sensors and controls its motors, then watch your code in action as the rover sets out across your classroom! We enable students to hit the ground coding. Read more at [rovercode.com](https://rovercode.com).
+
 ## How to Get Started
 * Join our [our chat](http://chat.rovercode.com) and say hello in any of the rooms!
 
